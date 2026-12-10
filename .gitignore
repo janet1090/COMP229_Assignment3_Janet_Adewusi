@@ -1,6 +1,7 @@
 # Dependencies
 node_modules/
-
+frontend/cypress/videos/
+frontend/cypress/screenshots/
 # Environment variables and secrets
 .env
 .env.*
