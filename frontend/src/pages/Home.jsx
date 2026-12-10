@@ -50,7 +50,7 @@ function Home() {
           I am developing strong technical and problem-solving skills through
           software projects, customer-facing technology work and continuous
           learning. My interests include accessible web development, artificial
-          intelligence, data workflows and reliable digital experiences.
+          intelligence, data workflows and reliable digital experiences. This Assignment 4 release is unit tested with Vitest, end-to-end tested with Cypress, and automatically deployed through GitHub and Vercel.
         </p>
       </section>
 
